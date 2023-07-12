@@ -5,3 +5,9 @@
 * Klassen- & Methodennamen: PascalCase
 * async Methoden/Funktionen async am Ende vom Namen
 * interne Felder in Klassen kleingeschrieben (ohne _!), im Konstruktor mit this. 
+
+## Git
+
+* Branchname für Features/Bugs: feature/*, bug/*
+* Pull-Request: grundsätzlich Name von Branch (evtl. Nummer von Feature), sonst noch Beschreibung, welches Feature etc. 
+* Commit: Änderung beschreiben
