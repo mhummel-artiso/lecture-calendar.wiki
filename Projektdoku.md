@@ -12,4 +12,5 @@ Verweise aus dem Internet
 
 
 # Konsistenz von Kursjahrgang zwischen MongoDB und MariaDB
+* Was ist wenn Informationen auf beiden Datenbanken für ein Jahrgang verändert werden müssen, und beim Einfügen auf MongoDB alles korrekt funktioniert hat aber bei MariaDB die Web-Anwendung oder Datenbank abstürzt?
  
