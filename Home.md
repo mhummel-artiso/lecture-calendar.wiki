@@ -30,8 +30,12 @@
 * Frontend: 
   - React mit Typescript
   - MaterialUI als Framework
+  - prettier für Codeformatierung
 
 * Backend: C# und ASP .NET 7
+
+* Kalenderformat: iCal
+
 
 ## Komponentendiagramm
 
