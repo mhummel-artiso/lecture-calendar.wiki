@@ -36,6 +36,12 @@
 
 * Kalenderformat: iCal
 
+* Datenbanken:
+  - Kalendereinträge: non-sql (MongoDB)
+  - Benutzer, Kurse, Rolle: sql (mariaDB)
+
+* Authentifizierung: JWT
+
 
 ## Komponentendiagramm
 
