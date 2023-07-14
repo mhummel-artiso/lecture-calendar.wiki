@@ -1,0 +1,1 @@
+* wäre es i. O., auf SQL-Benutzerdb zu verzichten und stattdessen alle Benutzerdaten in YML File (Authelia) zu speichern?
