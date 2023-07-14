@@ -11,3 +11,11 @@
 * Branchname für Features/Bugs: feature/*, bug/*
 * Pull-Request: grundsätzlich Name von Branch (evtl. Nummer von Feature), sonst noch Beschreibung, welches Feature etc. 
 * Commit: Änderung beschreiben
+
+## API Endpunkte Aufbau
+
+* Validierung
+* Service Aufruf
+* Return Ergebnis von Service an Client
+
+   
