@@ -18,4 +18,10 @@ Beispiel:
 
 ## Caching in MongoDb
 https://www.mongodb.com/docs/manual/faq/fundamentals/#does-mongodb-handle-caching-
- 
+
+
+## MongoDB Init File
+https://dev.to/mikelogaciuk/docker-initialize-custom-users-and-databases-in-mongodb-3dkb
+
+## AutoMapper API
+https://dev.to/moe23/net-6-automapper-data-transfer-objects-dtos-49e
