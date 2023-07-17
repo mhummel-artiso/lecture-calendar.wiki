@@ -29,3 +29,5 @@ https://dev.to/moe23/net-6-automapper-data-transfer-objects-dtos-49e
 ## Services werden wenn es gebraucht wird immer ID von Calendar übergeben und nicht Calendar Name
 - wieso? Einheitlichkeit
 - Eindeutigkeit
+
+## MongoDB braucht keinen User mit EInschränkungen, da alles nicht im Web läuft und wir volle Kontrolle über MongoDB haben.
