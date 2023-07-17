@@ -30,4 +30,4 @@ https://dev.to/moe23/net-6-automapper-data-transfer-objects-dtos-49e
 - wieso? Einheitlichkeit
 - Eindeutigkeit
 
-## MongoDB braucht keinen User mit EInschränkungen, da alles nicht im Web läuft und wir volle Kontrolle über MongoDB haben.
+## MongoDB braucht keinen User mit Einschränkungen, da alles nicht im Web läuft und wir volle Kontrolle über MongoDB haben.
