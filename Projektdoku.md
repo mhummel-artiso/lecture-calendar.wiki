@@ -25,3 +25,7 @@ https://dev.to/mikelogaciuk/docker-initialize-custom-users-and-databases-in-mong
 
 ## AutoMapper API
 https://dev.to/moe23/net-6-automapper-data-transfer-objects-dtos-49e
+
+## Services werden wenn es gebraucht wird immer ID übergeben
+- wieso? Einheitlichkeit
+- Eindeutigkeit
