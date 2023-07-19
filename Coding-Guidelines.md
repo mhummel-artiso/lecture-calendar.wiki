@@ -18,4 +18,7 @@
 * Service Aufruf
 * Return Ergebnis von Service an Client
 
+## Vor dem Commit
+* Änderungen im Frontend? ```npx prettier --write .```
+
    
