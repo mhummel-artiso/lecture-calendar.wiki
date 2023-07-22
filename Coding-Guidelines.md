@@ -19,6 +19,7 @@
 * Return Ergebnis von Service an Client
 
 ## Vor dem Commit
+Navigiere zum Verzeichnis: lecture-calendar\src\calendar-client
 * Änderungen im Frontend? ```npx prettier --write .```
 
    
