@@ -19,4 +19,4 @@ npm config set legacy-peer-deps true
 3. http starten: 
 ![image](https://github.com/mhummel-artiso/lecture-calendar/assets/97592367/41471676-0eb4-4933-9f48-9addd772a42f)
 4. Jetzt öffnet sich die Internetseite ```http://localhost:5057/swagger/index.html```. Dort kannst du Testdaten einfügen, updaten, entfernen. Du kannst auch bevor du die API startest noch Breakpoints setzten und dann z.B. bei einem Insert alles genau debuggen wenn du nicht genau weißt, was in der API vor sich geht.
-5. Willst du die Testdaten auf MongoDB auf 0 zurücksetzten, dann machst du im Hauptverzeichnis ```docker compose down -v```. Danach wieder ```docker compose up mongodb -d``` um MongoDB wieder neu zu erzeugen. Das -v steht dafür.
+5. Willst du die Testdaten auf MongoDB auf 0 zurücksetzten, dann machst du im Hauptverzeichnis ```docker compose down -v```. Danach wieder ```docker compose up mongodb -d``` um MongoDB wieder neu zu erzeugen. Wofür das -d und -v steht, kann ich dir mal wann anderes erklären.
